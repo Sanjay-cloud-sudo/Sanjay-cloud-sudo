@@ -36,7 +36,7 @@ int main() {
 ```
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sanjay-y-59a7b9434">
+  <a href="https://www.linkedin.com/in/sanjay-yadav-dev">
     <img src="https://img.shields.io/badge/Connect_With_Me-LinkedIn-006400?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
