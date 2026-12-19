@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Initializing+AI+%26+Robotics+Protocols...;Accessing+MITS+Gwalior+Mainframe...;BS+Data+Science+%40+IIT+Madras...;Building+with+C%2B%2B,+Python,+OpenCV+%26+ROS...;Dev+Environment:+Ubuntu+Linux+%2B+VS+Code...;System+Ready.&v=3" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=1st-Year+ITAIAR+Undergrad+%40+MITS+Gwalior...;BS+Data+Science+%40+IIT+Madras...;Exploring+C%2B%2B,+Python+%26+OpenCV...;Dev+Environment:+Ubuntu+Linux+%2B+VS+Code...;System+Ready.&v=4" alt="Typing Animation" />
 </p>
 
 <div align="center">
@@ -22,15 +22,15 @@ using namespace std;
 struct Developer {
     string name = "Sanjay Yadav";
     string location = "Gwalior, MP, India";
-    string education[2] = {"B.Tech ITAIAR @ MITS Gwalior", "BS Data Science @ IIT Madras"};
+    string education[2] = {"1st-Year B.Tech ITAIAR @ MITS Gwalior", "BS Data Science @ IIT Madras"};
     string environment = "Ubuntu Linux & Windows | VS Code | Git & GitHub";
-    string focus = "Computer Vision (OpenCV / YOLO), Embedded Robotics (ESP32 / ROS) & C++";
+    string currently_learning = "C++ Fundamentals, Python & Computer Vision (OpenCV)";
 };
 
 int main() {
     Developer sanjay;
-    cout << "Building autonomous rovers, computer vision pipelines & core C++ systems..." << endl;
-    cout << "Status: Open to robotics competitions, hackathons & open-source collaboration." << endl;
+    cout << "1st-year engineering student exploring programming, computer vision & electronics..." << endl;
+    cout << "Status: Learning step-by-step and open to hackathons & student collaborations." << endl;
     return 0;
 }
 ```
@@ -41,18 +41,17 @@ int main() {
   </a>
 </p>
 
-### 🚀 Featured Projects
+### 🚀 Projects & Learning Log
 | 🛠️ Project | 💻 Tech Stack | 📌 Focus |
 | :--- | :--- | :--- |
-| **Obstacle-Tracking & Challenge Rovers** | ESP32, Arduino IDE, ROS, Camera | Autonomous navigation & motor control |
-| **AI Robotic Laser Weeder** | Python, OpenCV, YOLO | Real-time crop vs. weed detection |
-| **Zener Diode Voltage Regulator** | Analog Electronics, PCB Design | Hardware circuit design & analysis |
-| **College C++ Practice** | C++, Git, VS Code | Core programming & DSA fundamentals |
+| **Real-time Object Detection & Tracking** *(In Progress)* | Python, OpenCV | Frame-by-frame object detection & tracking on video/webcam |
+| **Zener Diode Voltage Regulator** | Analog Electronics | Hardware circuit design & voltage regulation analysis |
+| **College C++ Practice** | C++, Git, VS Code | Core C++ programming fundamentals |
 
 ### ⚙️ Core Architecture
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,py,opencv,arduino,ros,ubuntu,linux,vscode,git,github,html&theme=dark&perline=6" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=cpp,c,py,opencv,ubuntu,linux,vscode,git,github,html&theme=dark&perline=10" alt="Tech Stack" />
   </a>
 </p>
 
